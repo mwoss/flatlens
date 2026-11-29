@@ -16,5 +16,6 @@ strong { color: var(--ink); }
 .brand { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; text-decoration: none; color: inherit; }
 .brand img { width: 48px; height: 48px; }
 .brand span { font-weight: 800; font-size: 20px; letter-spacing: -0.02em; }
+.demo { display: block; width: 100%; height: auto; margin: 28px 0; border-radius: 14px; background: #eef6f4; box-shadow: 0 10px 30px rgba(31, 42, 44, .12); }
 hr { margin: 56px 0; border: 0; border-top: 1px solid var(--hair); }
 nav.lang { font-size: 15px; color: var(--ink-3); }
