@@ -17,5 +17,8 @@ strong { color: var(--ink); }
 .brand img { width: 48px; height: 48px; }
 .brand span { font-weight: 800; font-size: 20px; letter-spacing: -0.02em; }
 .demo { display: block; width: 100%; height: auto; margin: 28px 0; border-radius: 14px; background: #eef6f4; box-shadow: 0 10px 30px rgba(31, 42, 44, .12); }
+.cta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: 0 0 28px; }
+.add { display: inline-block; padding: 12px 24px; border-radius: 999px; background: var(--accent); color: #fff; font-weight: 700; text-decoration: none; }
+.add:hover { background: #096a61; }
 hr { margin: 56px 0; border: 0; border-top: 1px solid var(--hair); }
 nav.lang { font-size: 15px; color: var(--ink-3); }
