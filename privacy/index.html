@@ -13,16 +13,17 @@
     <nav class="lang">English · <a href="#pl" hreflang="pl">Polski</a></nav>
 
     <h1>Privacy policy</h1>
-    <p class="muted">Last updated: 29 November 2026</p>
+    <p class="muted">Last updated: 3 December 2026</p>
     <p>FlatLens is a free Chrome extension that shows the listings of an OLX apartment search on a map, with each listing's monthly cost and location read from its description. It has no account, no server and no analytics. FlatLens is an independent tool and is not affiliated with or endorsed by OLX.</p>
 
     <h2>What FlatLens does with data</h2>
     <p><strong>Listings.</strong> When you click the FlatLens icon, FlatLens reads the address (URL) of the current tab. If it is an OLX real-estate search, FlatLens asks the OLX site of that search (www.olx.pl, www.olx.pt, www.olx.ro, www.olx.bg or www.olx.ua) for the listings of that search. Listing photos load directly from OLX's servers.</p>
-    <p><strong>Descriptions.</strong> Listing descriptions are read on your computer by Chrome's built-in AI model (Gemini Nano). They are not sent to any AI service, to the developer, or anywhere else.</p>
+    <p><strong>Descriptions.</strong> By default, listing descriptions are read on your computer by Chrome's built-in AI model (Gemini Nano). They are not sent to any AI service, to the developer, or anywhere else.</p>
+    <p><strong>Optional: Gemini with your own key.</strong> If you turn on "Faster reading with Gemini", agree to it, and enter your own Gemini API key from Google AI Studio, FlatLens sends the titles and the relevant parts of the descriptions of the listings it reads to Google's Gemini API (generativelanguage.googleapis.com), with your key, and asks Google not to store the requests. Nothing about you is sent with them. Google's Gemini API terms and privacy policy apply; on Google's free tier outside the EU, the UK and Switzerland, Google may use this text to improve its products. "Stop using Gemini" turns it off and deletes the key.</p>
     <p><strong>Addresses and map.</strong> In Poland, when a description names a street, FlatLens sends that street name and number, together with the city, to the public address service of GUGiK (Główny Urząd Geodezji i Kartografii, Poland's surveying office, services.gugik.gov.pl) to get map coordinates. Map images come from GUGiK's geoportal (mapy.geoportal.gov.pl) and are based on OpenStreetMap data. Outside Poland, the street, number and city are sent to Photon (photon.komoot.io, run by komoot GmbH, Germany), and map images come from the OpenStreetMap Foundation's tile servers (tile.openstreetmap.org); those map image requests name FlatLens's website as the referring page.</p>
     <p><strong>District outlines.</strong> When you point at a marker for listings where only the district is known, FlatLens sends that district's name and city (for example "Mokotów, Warszawa") to OpenStreetMap's Nominatim service (nominatim.openstreetmap.org, run by the OpenStreetMap Foundation) to draw the district's boundary on the map. These requests also name FlatLens's website as the referring page.</p>
-    <p><strong>Your IP address.</strong> Like any web request, the requests to OLX, GUGiK, Photon, Nominatim and the OpenStreetMap tile servers carry your IP address, so those services see it.</p>
-    <p><strong>Stored on your device.</strong> FlatLens saves, in Chrome's extension storage on your computer only: your favorites, hidden and opened listings, your sort order, and a cache of description results, address lookups and district outlines. This data never leaves your device. Removing the extension deletes it.</p>
+    <p><strong>Your IP address.</strong> Like any web request, the requests to OLX, GUGiK, Photon, Nominatim, the OpenStreetMap tile servers and, if you use it, Google's Gemini API carry your IP address, so those services see it.</p>
+    <p><strong>Stored on your device.</strong> FlatLens saves, in Chrome's extension storage on your computer only: your saved, hidden and opened listings, your sort order, your Gemini API key if you entered one, and a cache of description results, address lookups and district outlines. This data never leaves your device, except the key, which is sent only to Google with the Gemini requests. Removing the extension deletes it.</p>
 
     <h2>What FlatLens does not do</h2>
     <ul>
@@ -31,7 +32,7 @@
       <li>It does not read the content of any page. It only reads page addresses: of the tab where you click its icon, and of OLX pages, to show its "See on map" button on real-estate searches. That check happens on your device; nothing is sent.</li>
     </ul>
     <p>The use of information received by FlatLens adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
-    <p>Requests to OLX, GUGiK, Photon and OpenStreetMap are subject to their own privacy policies.</p>
+    <p>Requests to OLX, GUGiK, Photon, OpenStreetMap and Google are subject to their own privacy policies.</p>
 
     <h2>Changes and contact</h2>
     <p>If this policy changes, the new version will be published at this address with a new date. Questions: <a href="mailto:wos.mateusz@proton.me">wos.mateusz@proton.me</a></p>
@@ -40,16 +41,17 @@
 
     <section id="pl" lang="pl">
       <h1>Polityka prywatności</h1>
-      <p class="muted">Ostatnia aktualizacja: 29 listopada 2026</p>
+      <p class="muted">Ostatnia aktualizacja: 3 grudnia 2026</p>
       <p>FlatLens to darmowe rozszerzenie do Chrome, które pokazuje ogłoszenia z wyszukiwania mieszkań na OLX na mapie, razem z miesięcznym kosztem i lokalizacją odczytanymi z opisu. Nie ma konta, serwera ani analityki. FlatLens jest niezależnym narzędziem, niepowiązanym z OLX.</p>
 
       <h2>Co FlatLens robi z danymi</h2>
       <p><strong>Ogłoszenia.</strong> Po kliknięciu ikony FlatLens rozszerzenie odczytuje adres (URL) bieżącej karty. Jeśli to wyszukiwanie nieruchomości na OLX, pobiera z serwisu OLX tego wyszukiwania (www.olx.pl, www.olx.pt, www.olx.ro, www.olx.bg lub www.olx.ua) ogłoszenia z tego wyszukiwania. Zdjęcia ładują się bezpośrednio z serwerów OLX.</p>
-      <p><strong>Opisy.</strong> Opisy ogłoszeń są czytane na Twoim komputerze przez wbudowany w Chrome model AI (Gemini Nano). Nie są wysyłane do żadnej usługi AI, do autora ani nigdzie indziej.</p>
+      <p><strong>Opisy.</strong> Domyślnie opisy ogłoszeń są czytane na Twoim komputerze przez wbudowany w Chrome model AI (Gemini Nano). Nie są wysyłane do żadnej usługi AI, do autora ani nigdzie indziej.</p>
+      <p><strong>Opcjonalnie: Gemini z własnym kluczem.</strong> Jeśli włączysz „Szybsze czytanie z Gemini”, wyrazisz zgodę i podasz własny klucz Gemini API z Google AI Studio, FlatLens wysyła tytuły i istotne fragmenty opisów czytanych ogłoszeń do Gemini API od Google (generativelanguage.googleapis.com) z Twoim kluczem i prosi Google, żeby nie przechowywało tych zapytań. Nie są do nich dołączane żadne dane o Tobie. Obowiązują warunki i polityka prywatności Gemini API od Google; w darmowym planie poza UE, Wielką Brytanią i Szwajcarią Google może używać tego tekstu do ulepszania swoich usług. „Przestań używać Gemini” wyłącza tę funkcję i usuwa klucz.</p>
       <p><strong>Adresy i mapa.</strong> W Polsce, gdy opis zawiera ulicę, FlatLens wysyła jej nazwę i numer wraz z miastem do publicznej usługi adresowej GUGiK (services.gugik.gov.pl), żeby uzyskać współrzędne. Podkład mapy pochodzi z geoportalu GUGiK (mapy.geoportal.gov.pl) i opiera się na danych OpenStreetMap. Poza Polską ulica, numer i miasto trafiają do usługi Photon (photon.komoot.io, prowadzonej przez komoot GmbH, Niemcy), a podkład mapy pochodzi z serwerów OpenStreetMap Foundation (tile.openstreetmap.org); zapytania o podkład mapy podają stronę FlatLens jako stronę odsyłającą.</p>
       <p><strong>Granice dzielnic.</strong> Gdy wskażesz znacznik ogłoszeń, dla których znana jest tylko dzielnica, FlatLens wysyła nazwę tej dzielnicy i miasta (np. „Mokotów, Warszawa”) do usługi Nominatim OpenStreetMap (nominatim.openstreetmap.org, prowadzonej przez OpenStreetMap Foundation), żeby narysować granicę dzielnicy na mapie. Te zapytania również podają stronę FlatLens jako stronę odsyłającą.</p>
-      <p><strong>Twój adres IP.</strong> Jak każde zapytanie w sieci, zapytania do OLX, GUGiK, Photon, Nominatim i serwerów map OpenStreetMap zawierają Twój adres IP, więc te usługi go widzą.</p>
-      <p><strong>Dane na Twoim urządzeniu.</strong> FlatLens zapisuje wyłącznie w pamięci rozszerzenia na Twoim komputerze: ulubione, ukryte i otwarte ogłoszenia, kolejność sortowania oraz pamięć podręczną wyników z opisów, adresów i granic dzielnic. Te dane nie opuszczają urządzenia. Usunięcie rozszerzenia je kasuje.</p>
+      <p><strong>Twój adres IP.</strong> Jak każde zapytanie w sieci, zapytania do OLX, GUGiK, Photon, Nominatim, serwerów map OpenStreetMap oraz, jeśli z niego korzystasz, Gemini API od Google zawierają Twój adres IP, więc te usługi go widzą.</p>
+      <p><strong>Dane na Twoim urządzeniu.</strong> FlatLens zapisuje wyłącznie w pamięci rozszerzenia na Twoim komputerze: zapisane, ukryte i otwarte ogłoszenia, kolejność sortowania, Twój klucz Gemini API, jeśli go podasz, oraz pamięć podręczną wyników z opisów, adresów i granic dzielnic. Te dane nie opuszczają urządzenia, z wyjątkiem klucza, który trafia tylko do Google razem z zapytaniami do Gemini. Usunięcie rozszerzenia je kasuje.</p>
 
       <h2>Czego FlatLens nie robi</h2>
       <ul>
@@ -58,7 +60,7 @@
         <li>Nie czyta zawartości żadnej strony. Odczytuje tylko adresy stron: karty, na której klikniesz jego ikonę, oraz stron OLX, żeby pokazać przycisk „Zobacz na mapie” przy wyszukiwaniach nieruchomości. To sprawdzenie odbywa się na Twoim urządzeniu; nic nie jest wysyłane.</li>
       </ul>
       <p>Wykorzystanie informacji przez FlatLens jest zgodne z zasadami Chrome Web Store User Data Policy, w tym z wymaganiami Limited Use.</p>
-      <p>Zapytania do OLX, GUGiK, Photon i OpenStreetMap podlegają ich własnym politykom prywatności.</p>
+      <p>Zapytania do OLX, GUGiK, Photon, OpenStreetMap i Google podlegają ich własnym politykom prywatności.</p>
 
       <h2>Zmiany i kontakt</h2>
       <p>Nowa wersja polityki pojawi się pod tym adresem z nową datą. Pytania: <a href="mailto:wos.mateusz@proton.me">wos.mateusz@proton.me</a></p>
